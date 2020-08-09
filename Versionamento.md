@@ -1,5 +1,3 @@
-## Versionamento
-
 Ao criar uma nova tag de versão deve seguir o formato  MAJOR.MINOR.PATCH
 
 Exemplos: v1.0.0, v2.1.3
