@@ -1,1 +1,1 @@
-Welcome to the loopis-conventions wiki!
+Bem vindo a wiki da Loopis Conventions!
